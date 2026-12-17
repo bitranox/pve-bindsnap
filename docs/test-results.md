@@ -437,6 +437,17 @@ Run on 2026-11-28 by the automated vetting job: one nested PVE node per build, r
 | 6.1.29        | 6.0.15                   | 9.3.1 | script            | 28/28                                             |
 | 6.1.29        | 6.0.15                   | 9.3.1 | negative          | skipped: origin/main already lists both checksums |
 
+## 1.12.2: pve-container 6.1.30
+
+Run on 2026-12-17 by the automated vetting job: one nested PVE node per build, reset to its clean state before and after every scenario. The negative control runs the previous release's module on the new build, which must refuse it as untested.
+
+| pve-container | libpve-guest-common-perl | PVE   | scenario          | result                                            |
+|---------------|--------------------------|-------|-------------------|---------------------------------------------------|
+| 6.1.30        | 6.0.15                   | 9.3.1 | upgrade to 6.1.30 | 25/25                                             |
+| 6.1.30        | 6.0.15                   | 9.3.1 | deb               | 46/46                                             |
+| 6.1.30        | 6.0.15                   | 9.3.1 | script            | 28/28                                             |
+| 6.1.30        | 6.0.15                   | 9.3.1 | negative          | skipped: origin/main already lists both checksums |
+
 ## Aftermath
 
 The test CT was restored to its original config (rootfs only, original Notes, no test
